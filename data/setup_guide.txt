@@ -1,0 +1,23 @@
+ANDROID STUDIO SETUP
+- Download Android Studio from the official Android developer website.
+- During installation, allow all required permissions.
+- Make sure Android SDK is installed.
+- Use SDK Manager to install platform tools.
+- If emulator is slow, enable virtualization in BIOS.
+- Restart the system if prompted after installation.
+
+NODE.JS SETUP
+- Download Node.js from the official website.
+- Choose the LTS (Long Term Support) version.
+- During installation, allow Node.js to be added to PATH.
+- After installation, open Command Prompt and run:
+  node -v
+  npm -v
+- If commands are not recognized, restart the system.
+
+MONGODB SETUP
+- Download MongoDB Community Server from the official website.
+- Choose the correct operating system version.
+- Install MongoDB as a service.
+- Use MongoDB Compass for database interaction.
+- If MongoDB does not start, check services and port 27017.
